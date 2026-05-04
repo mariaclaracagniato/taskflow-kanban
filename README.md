@@ -4,7 +4,7 @@ Projeto React profissional com board Kanban, drag & drop, filtros e CRUD complet
 
 ---
 
-## ✅ PASSO A PASSO — COMO RODAR NO VS CODE
+##  PASSO A PASSO — COMO RODAR NO VS CODE
 
 ### ANTES DE TUDO — Instale o Node.js (só na primeira vez)
 
@@ -45,7 +45,7 @@ npm install
 
 Aguarde. Vai aparecer um monte de texto baixando pacotes. Quando parar e voltar ao cursor, está pronto.
 
-> ⚠️ Só precisa fazer isso UMA vez por projeto.
+>  Só precisa fazer isso UMA vez por projeto.
 
 ---
 
@@ -72,7 +72,7 @@ Segure **Ctrl** e clique no link **http://localhost:5173/**
 
 OU abra seu navegador e acesse: **http://localhost:5173**
 
-🎉 O projeto vai estar rodando!
+ O projeto vai estar rodando!
 
 ---
 
@@ -82,7 +82,7 @@ Quando quiser parar, clique no terminal e pressione **Ctrl + C**
 
 ---
 
-## 📁 ESTRUTURA DO PROJETO
+##  ESTRUTURA DO PROJETO
 
 ```
 taskflow-kanban/
@@ -96,7 +96,7 @@ taskflow-kanban/
 
 ---
 
-## 🚀 COMO COLOCAR NO GITHUB
+##  COMO COLOCAR NO GITHUB
 
 ### Se ainda não tem Git instalado:
 Baixe em: https://git-scm.com/downloads e instale.
@@ -126,7 +126,7 @@ git push -u origin main
 
 ---
 
-## ✨ FUNCIONALIDADES DO PROJETO
+##  FUNCIONALIDADES DO PROJETO
 
 - ✅ Board Kanban com 3 colunas (A Fazer, Em Andamento, Concluído)
 - ✅ Criar, editar e excluir tarefas
@@ -151,4 +151,4 @@ git push -u origin main
 
 ---
 
-Feito com 💜 para portfólio profissional.
+
